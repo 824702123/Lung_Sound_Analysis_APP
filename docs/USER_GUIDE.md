@@ -9,7 +9,7 @@
 
 ## 1. 安装
 
-1. 从 GitHub Releases 下载已签名的 APK；
+1. 从 [GitHub Releases](https://github.com/824702123/Lung_Sound_Analysis_APP/releases) 下载已签名的 APK；
 2. 在手机上允许浏览器或文件管理器安装未知来源应用；
 3. 安装并打开 **Lung Sound Analysis**。
 

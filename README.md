@@ -29,8 +29,8 @@ management. It is not a medical device and the bundled demo weights are untraine
 
 ## 下载与安装
 
-正式的已签名 APK 会作为 **GitHub Releases Assets** 提供，不提交到 Git 仓库。
-仓库源码和内置演示模型均可从 Release 对应 tag 复现。
+正式的已签名 APK 发布在 [GitHub Releases](https://github.com/824702123/Lung_Sound_Analysis_APP/releases)，
+不提交到 Git 仓库。仓库源码和内置演示模型均可从 Release 对应 tag 复现。
 
 用户安装步骤：
 
