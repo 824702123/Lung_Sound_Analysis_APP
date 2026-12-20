@@ -1,0 +1,46 @@
+# Android / Gradle artifacts
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+*.log
+
+# Local toolchains used during development
+.toolchain/
+.android-sdk/
+.python311/
+
+# Release binaries and signing material
+*.apk
+*.aab
+dist/
+release/
+*.keystore
+*.jks
+keystore.properties
+*.pem
+*.p12
+
+# Private recordings, datasets, trained models and research material
+shujuji/
+quanzhong/
+testdata/
+recordings/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+docs/screenshots/
+full_fold1_report.txt
+docs/experiment-mode.md
+
+# Environment / editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
